@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This repository has been moved to a monorepo.**
+> All future development, issues, and Angular 22+ updates for `ng-easing` are maintained at:
+> 👉 **https://github.com/wangta69/ng-npms/tree/master/projects/ng-easing**
+>
+> *(이 저장소는 모노레포로 통합되었습니다. 최신 소스 및 이슈는 위 링크에서 관리되며, npm 패키지 설치 방법 `npm install ng-easing`은 기존과 동일합니다.)*
+> 
 # ng-easing
 Ease Animation for angular [Tested for angular6]
 
